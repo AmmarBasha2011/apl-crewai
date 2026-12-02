@@ -1,0 +1,18 @@
+{
+  "name": "crewai",
+  "version": "1.0.0",
+  "title": "مكتبة crewai للغة APL",
+  "description": "فرق وكلاء الذكاء الاصطناعي. كلمات عربية للغة APL تلف حزمة crewai.",
+  "entry": "crewai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crewai"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crewai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crewai"
+}
