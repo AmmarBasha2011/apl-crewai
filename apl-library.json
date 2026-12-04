@@ -1,6 +1,6 @@
 {
   "name": "crewai",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة crewai للغة APL",
   "description": "فرق وكلاء الذكاء الاصطناعي. كلمات عربية للغة APL تلف حزمة crewai.",
   "entry": "crewai_funcs.py",
