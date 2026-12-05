@@ -1,13 +1,15 @@
 {
   "name": "crewai",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "title": "مكتبة crewai للغة APL",
   "description": "فرق وكلاء الذكاء الاصطناعي. كلمات عربية للغة APL تلف حزمة crewai.",
   "entry": "crewai_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "crewai"
+    "crewai",
+    "opentelemetry-sdk",
+    "opentelemetry-exporter-otlp-proto-http"
   ],
   "keywords": [
     "apl",
